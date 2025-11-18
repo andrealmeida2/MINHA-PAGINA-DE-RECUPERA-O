@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Minha Página de Recuperação</title>
+
+    <style>
+        body {
+            background-color: #f2f2f2; /* Cor de fundo clara */
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: blue; /* Título azul */
+        }
+
+        h2 {
+            text-align: center; /* Centraliza o subtítulo */
+        }
+
+        p {
+            color: gray; /* Parágrafo cinza */
+        }
+
+        ul li {
+            font-weight: bold; /* Itens em negrito */
+        }
+
+        img {
+            width: 200px;              /* Ajuste de tamanho */
+            border-radius: 15px;       /* Borda arredondada */
+            display: block;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Minha Página de Recuperação</h1>
+
+    <h2>ANDRE ALMEIDA</h2>
+
+    <p>
+        Em Pensamento Computacional, considero importante aprender a resolver problemas
+        de forma lógica, entender como dividir tarefas complexas em partes menores e
+        desenvolver estratégias eficientes para criar soluções inteligentes.
+    </p>
+
+    <ul>
+        <li>Aprendi a usar tags básicas como <code>h1</code>, <code>p</code> e <code>img</code>.</li>
+        <li>Aprendi a aplicar estilos usando CSS interno e inline.</li>
+        <li>Aprendi a criar listas, links e organizar melhor a estrutura de uma página.</li>
+    </ul>
+
+    <a href="https://github.com/seuusuario" target="_blank">Meu GitHub</a>
+
+    <img src="https://via.placeholder.com/300" alt="Imagem ilustrativa">
+</body>
+</html>
